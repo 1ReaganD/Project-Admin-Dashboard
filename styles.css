@@ -1,0 +1,259 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    
+}
+
+/* HEADER SECTION  */
+.header {
+    grid-column: 2 / span 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
+    background-color: white;
+    padding: 0 40px 0 40px;
+    box-shadow: 4px 4px 5px gray;
+}
+
+.header-container-1 {
+    grid-column: 1 / span 1;
+    display: grid;
+    justify-content: start;
+    align-content: center;
+    grid-template-columns: 1fr 20fr;
+    gap: 20px;
+}
+
+img {
+    width: 30px;
+    height: 30px;
+}
+
+#icon-search {
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgb(139, 136, 136);
+    border: 0;
+}
+
+.header-container-2 {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-icon {
+    width: 45px;
+    height: 45px;
+}
+
+.header-container-2 p {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.header-container-3 {
+    grid-template-columns: auto auto;
+    display: grid;
+    justify-content: start;
+    align-items: center;
+}
+
+.profile-icon-larger {
+    width: 120px;
+    height: 80px;
+}
+
+.header-container-3 p {
+    font-weight: bold;
+}
+
+.header-container-4 {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    justify-content: end;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-container-4 button {
+    color: white;
+    background-color: rgb(93, 93, 223);
+    border-radius: 20px;
+    text-align: center;
+    font-size: 19px;
+    /* font-weight: bold; */
+    height: 40px;
+    border: 0;
+}
+
+
+
+/* SIDEBAR SECTION */
+.sidebar {
+    grid-row: 1 / span 2;
+    display: grid;
+    align-items: start;
+    background-color: blue;
+}
+
+.sidebar div:nth-child(1) {
+    display: grid;
+    grid-template-columns: 50px auto;
+    justify-content: start;
+    align-items: center;
+}
+
+.sidebar-dashboard-icon {
+    width: 50px;
+    height: 40px;
+}
+
+.sidebar-dashboard-icon~p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sidebar>div>div {
+    display: grid;
+    grid-template-columns: 50px auto;
+    justify-content: start;
+    align-items: center;
+}
+
+[class*="sidebar-"]~p {
+    color: white;
+}
+
+[class$="icon-small"] {
+    width: 40px;
+    height: 20px;
+}
+
+[class$="icon-small"]~p {
+    font-weight: bolder;
+}
+
+
+/* MAIN CONTENT SECTION */
+.main-content {
+    background-color: gray;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding: 10px;
+    gap: 20px;
+}
+
+h2 {
+    text-align: left;
+}
+.side-1{
+    grid-template-rows: 50px 1fr;
+}
+.side-1-inner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    align-content: start;
+    gap: 10px;
+
+}
+
+.cards-background {
+    background-color: orange;
+    padding: 0 0 0 10px;
+    border-radius: 20px;
+    max-height: fit-content;
+}
+
+.cards {
+    padding: 20px;
+    display: grid;
+    grid-template-rows: auto auto auto;
+    justify-content: center;
+    align-content: center;
+    background-color: rgb(255, 255, 255);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.cards-title {
+    font-weight: bold;
+    text-align: left;
+}
+
+.cards-info {
+    text-align: left;
+}
+
+.cards-icons {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: end;
+    gap: 15px;
+}
+
+.side-2 {
+    display: grid;
+    grid-template-rows: 50px 300px 50px 220px;
+    gap: 10px;
+}
+
+.Announcements {
+    border-radius: 20px;
+    border: 1px solid white;
+    display: grid;
+    grid-template-rows: 100px 100px 100px;
+    padding: 0 10px 0 10px;
+    background-color: white;
+}
+
+.Announcements > div {
+    border-bottom: 1px solid black;
+    overflow: hidden;
+    
+}
+
+.Announcements-one,
+.Announcements-two,
+.Announcements-three {
+    text-align: left;
+}
+
+.title-announcement {
+    font-weight: bold;
+}
+
+
+.container-trending {
+    display: grid;
+    align-content: start;
+    border-radius: 20px;
+    grid-template-rows: repeat(4, 75px);
+    padding: 0 10px 0 10px;
+    background-color: white;
+    border: 1px solid white;
+    overflow: hidden;
+}
+
+.container-trending > div {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    grid-template-columns: 30px 1fr;
+    gap: 10px;
+    border-bottom: 1px solid black;
+}
+.container-trending > div > div {
+    font-size: 10px;
+}
